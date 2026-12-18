@@ -1,11 +1,5 @@
 # VirtualCeLLM: A Comprehensive Benchmark for Large Language Models in Cellular Biology
 
-**KDD 2027 · Datasets and Benchmarks Track** · [Paper DOI](https://doi.org/10.1145/3862868.3871528)
-
-Jingbo Zhou\*, Chang Yu\*, Zhongqi Wang, Mutian Hong, Zhuoli Ouyang, Jun Xia, Cheng Tan, Zhen Lei, and Stan Z. Li
-
-\* Jingbo Zhou and Chang Yu contributed equally to this work.
-
 ## Benchmark overview
 
 VirtualCeLLM evaluates large language models on 11 subtasks across six task families in cellular biology. It compares 16 language model configurations with seven specialized numerical models and reports output validity separately from biological accuracy.
